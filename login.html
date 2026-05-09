@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login SITTA UT</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="container login-box">
+    <h1>LOGIN SITTA UT</h1>
+
+    <input type="email" id="email" placeholder="Masukkan Email">
+    <input type="password" id="password" placeholder="Masukkan Password">
+    
+    <!-- Tambahkan baris ini tepat di bawah password -->
+    <p id="pesanError" style="color: red; font-size: 14px; margin-top: 10px; margin-bottom: 10px; display: none; text-align: left; font-style: italic;"></p>
+
+    <button onclick="login()">Login</button>
+
+    <div class="link-box">
+        <a href="#" onclick="openModal('forgotModal')">Lupa Password</a>
+        <a href="#" onclick="openModal('registerModal')">Daftar</a>
+    </div>
+</div>
+
+<div id="forgotModal" class="modal">
+    <div class="modal-content">
+        <span class="close" onclick="closeModal('forgotModal')">&times;</span>
+        <h2>Lupa Password</h2>
+        <p>Silakan hubungi admin UT Daerah.</p>
+    </div>
+</div>
+
+<div id="registerModal" class="modal">
+    <div class="modal-content">
+        <span class="close" onclick="closeModal('registerModal')">&times;</span>
+        <h2>Daftar Akun</h2>
+
+
+        <input type="text" id="regNama" placeholder="Nama Lengkap">
+        <input type="email" id="regEmail" placeholder="Email">
+        <input type="password" id="regPassword" placeholder="Password">
+
+        
+        <button onclick="daftar()">Daftar</button>
+    </div>
+</div>
+
+<script src="js/data.js"></script>
+<script src="js/script.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Informasi Stok</title>
+
+    <link rel="stylesheet" href="css/style.css?v=2">
+</head>
+<body>
+
+<div class="container" style="padding: 20px;">
+    <h2>Informasi Stok Bahan Ajar</h2>
+    
+    <div style="background: #f4f4f4; padding: 15px; border-radius: 8px; margin-bottom: 20px;">
+    <h3>Tambah Stok Baru</h3>
+    <input type="text" id="kodeBarang" placeholder="Kode Barang (cth: ASIP4301)" style="margin: 5px;">
+    <input type="text" id="namaBarang" placeholder="Nama Barang" style="margin: 5px;">
+    
+    <input type="text" id="sampulBarang" placeholder="Link Sampul (cth: paud.jpg)" style="margin: 5px;">
+    
+    <input type="text" id="jenisBarang" placeholder="Jenis (cth: BMP)" style="margin: 5px;">
+    <input type="number" id="edisiBarang" placeholder="Edisi" style="margin: 5px;">
+    <input type="number" id="stokBarang" placeholder="Jumlah Stok" style="margin: 5px;">
+    
+    <button onclick="tambahStok()" style="margin: 5px; background-color: #28a745; color: white;">Tambah Stok</button>
+</div>
+
+    <table border="1" style="width: 100%; border-collapse: collapse; text-align: center;">
+    <thead style="background-color: #0056b3; color: white;">
+        <tr>
+            <th style="padding: 10px;">Sampul</th> 
+            <th style="padding: 10px;">Kode Barang</th>
+            <th style="padding: 10px;">Nama Barang</th>
+            <th style="padding: 10px;">Jenis Barang</th>
+            <th style="padding: 10px;">Edisi</th>
+            <th style="padding: 10px;">Stok</th>
+        </tr>
+    </thead>
+    <tbody id="tabelStok">
+    </tbody>
+</table>
+</div>
+
+<script src="js/data.js"></script>
+<script src="js/script.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard SITTA</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body style="padding: 0; margin: 0; background: #f0f4f8;">
+
+<div class="app-layout">
+
+    <div class="sidebar-ut">
+        
+        <div class="sidebar-menu">
+            <a href="stok.html"> Informasi Bahan Ajar</a>
+            <a href="tracking.html"> Tracking Pengiriman</a>
+
+            <div class="dropdown">
+                <button class="dropbtn"> Laporan ▾</button>
+                <div class="dropdown-content">
+                    <a href="#" onclick="fiturPengembangan()">Monitoring Progress DO Bahan Ajar</a>
+                    <a href="#" onclick="fiturPengembangan()">Rekap Bahan Ajar</a>
+                </div>
+            </div>
+
+            <a href="#" onclick="fiturPengembangan()"> Histori Transaksi Bahan Ajar </a>
+        </div>
+    </div>
+
+    <div class="main-content">
+        <h1>Dashboard Aplikasi SITTA</h1>
+        
+        <div class="greeting-container">
+            <h2 id="txtGreeting"></h2>
+            <p style="color: #666;">Selamat datang di sistem aplikasi SITTA Universitas Terbuka.</p>
+        </div>
+    </div>
+
+</div>
+
+<script src="js/script.js"></script>
+
+</body>
+</html>
